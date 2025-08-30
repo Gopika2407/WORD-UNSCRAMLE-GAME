@@ -1,0 +1,185 @@
+{
+  "levels": ["Easy", "Medium", "Hard", "Expert"],
+  "categories": ["Animals", "Countries", "Technology", "Movies"],
+  "words": {
+    "Easy": {
+      "Animals": [
+  { "word": "dog", "hint": "Loyal pet, barks" },
+  { "word": "elephant", "hint": "Largest land animal" },
+  { "word": "tiger", "hint": "Striped big cat" },
+  { "word": "rabbit", "hint": "Eats carrots, hops" },
+  { "word": "giraffe", "hint": "Has a long neck" },
+  { "word": "zebra", "hint": "Striped horse-like animal" },
+  { "word": "monkey", "hint": "Loves bananas, climbs trees" },
+  { "word": "bear", "hint": "Big furry animal, hibernates" },
+  { "word": "kangaroo", "hint": "Australian animal with pouch" },
+  { "word": "panda", "hint": "Eats bamboo, black and white" },
+  { "word": "horse", "hint": "Used for riding and racing" },
+  { "word": "sheep", "hint": "Gives wool" },
+  { "word": "cow", "hint": "Gives milk" },
+  { "word": "goat", "hint": "Climbs hills, gives milk" },
+  { "word": "fox", "hint": "Clever wild animal" },
+  { "word": "wolf", "hint": "Lives in packs, howls" },
+  { "word": "dolphin", "hint": "Smart sea mammal" },
+  { "word": "shark", "hint": "Big fish with sharp teeth" },
+  { "word": "whale", "hint": "Largest sea animal" },
+  { "word": "octopus", "hint": "Has eight arms" },
+  { "word": "penguin", "hint": "Flightless bird, lives in cold" },
+  { "word": "owl", "hint": "Nocturnal bird, hoots" },
+  { "word": "eagle", "hint": "Bird of prey, sharp eyesight" },
+  { "word": "parrot", "hint": "Colorful bird, can mimic words" },
+  { "word": "snake", "hint": "Slithers, some are venomous" },
+  { "word": "frog", "hint": "Lives in water and land, croaks" },
+  { "word": "turtle", "hint": "Has a hard shell" },
+  { "word": "crocodile", "hint": "Large reptile, lives in water" },
+  { "word": "hippopotamus", "hint": "Large animal, lives in rivers" },
+  { "word": "rhinoceros", "hint": "Has a horn on its nose" }
+],
+
+     "Countries": [
+  { "word": "india", "hint": "Taj Mahal" },
+  { "word": "spain", "hint": "Paella & Flamenco" },
+  { "word": "france", "hint": "Eiffel Tower" },
+  { "word": "japan", "hint": "Land of the Rising Sun" },
+  { "word": "brazil", "hint": "Famous for Carnival & Football" },
+  { "word": "egypt", "hint": "Pyramids of Giza" },
+  { "word": "australia", "hint": "Sydney Opera House" },
+  { "word": "canada", "hint": "Maple Leaf" },
+  { "word": "italy", "hint": "Colosseum & Pizza" },
+  { "word": "china", "hint": "Great Wall" },
+  { "word": "germany", "hint": "Oktoberfest" },
+  { "word": "mexico", "hint": "Chichen Itza & Tacos" },
+  { "word": "russia", "hint": "Largest country by area" },
+  { "word": "southafrica", "hint": "Table Mountain & Safari" },
+  { "word": "thailand", "hint": "Land of Smiles" }
+],
+
+     "Technology": [
+  { "word": "mouse", "hint": "Computer accessory" },
+  { "word": "app", "hint": "You install it" },
+  { "word": "keyboard", "hint": "Used for typing" },
+  { "word": "router", "hint": "Connects you to Wi-Fi" },
+  { "word": "server", "hint": "Stores and manages data" },
+  { "word": "robot", "hint": "Machine that can act like a human" },
+  { "word": "cloud", "hint": "Stores data online" },
+  { "word": "virus", "hint": "Harmful program" },
+  { "word": "chip", "hint": "Tiny electronic brain" },
+  { "word": "ai", "hint": "Artificial intelligence" },
+  { "word": "blockchain", "hint": "Tech behind cryptocurrency" },
+  { "word": "algorithm", "hint": "Step-by-step instructions for computers" },
+  { "word": "sensor", "hint": "Detects movement or light" },
+  { "word": "battery", "hint": "Powers your devices" },
+  { "word": "screen", "hint": "Displays visuals" },
+  { "word": "drone", "hint": "Flying gadget" },
+  { "word": "camera", "hint": "Captures photos and videos" },
+  { "word": "satellite", "hint": "Orbits Earth for communication" },
+  { "word": "usb", "hint": "Portable storage device" },
+  { "word": "printer", "hint": "Produces paper copies" }
+],
+
+      "Movies": [
+  { "word": "jaws", "hint": "Shark thriller" },
+  { "word": "cars", "hint": "Pixar racers" },
+  { "word": "frozen", "hint": "Disney ice princess" },
+  { "word": "shrek", "hint": "Green ogre" },
+  { "word": "up", "hint": "Flying house with balloons" },
+  { "word": "coco", "hint": "Day of the Dead adventure" },
+  { "word": "moana", "hint": "Voyage across the ocean" },
+  { "word": "aladdin", "hint": "Magic carpet ride" },
+  { "word": "dumbo", "hint": "Flying elephant" },
+  { "word": "bambi", "hint": "Young deer" },
+  { "word": "zootopia", "hint": "City of animals" },
+  { "word": "bolt", "hint": "Super dog" },
+  { "word": "rio", "hint": "Colorful parrots" },
+  { "word": "brave", "hint": "Scottish princess" },
+  { "word": "elf", "hint": "Christmas comedy" }
+]
+
+    },
+  "Medium": {
+  "Animals": [
+    { "word": "giraffe", "hint": "Tall with a long neck" },
+    { "word": "dolphin", "hint": "Smart sea mammal" },
+    { "word": "kangaroo", "hint": "Australian jumper" },
+    { "word": "peacock", "hint": "Colorful feathers" },
+    { "word": "penguin", "hint": "Bird that can’t fly" }
+  ],
+  "Countries": [
+    { "word": "brazil", "hint": "Amazon & football" },
+    { "word": "norway", "hint": "Fjords" },
+    { "word": "egypt", "hint": "Land of pyramids" },
+    { "word": "canada", "hint": "Maple leaf nation" },
+    { "word": "greece", "hint": "Birthplace of democracy" }
+  ],
+  "Technology": [
+    { "word": "android", "hint": "Mobile OS" },
+    { "word": "browser", "hint": "Surf the web" },
+    { "word": "server", "hint": "Hosts data online" },
+    { "word": "sensor", "hint": "Detects changes" },
+    { "word": "database", "hint": "Stores structured info" }
+  ],
+  "Movies": [
+    { "word": "inception", "hint": "Dream within a dream" },
+    { "word": "avatar", "hint": "Blue aliens" },
+    { "word": "frozen", "hint": "Disney ice queen" },
+    { "word": "matrix", "hint": "Red pill or blue pill" },
+    { "word": "gladiator", "hint": "Roman fighter" }
+  ]
+},
+
+"Hard": {
+  "Animals": [
+    { "word": "platypus", "hint": "Egg-laying mammal" },
+    { "word": "orangutan", "hint": "Orange great ape" },
+    { "word": "axolotl", "hint": "Mexican walking fish" },
+    { "word": "aardvark", "hint": "Ant-eating burrower" }
+  ],
+  "Countries": [
+    { "word": "kazakhstan", "hint": "Central Asia giant" },
+    { "word": "liechtenstein", "hint": "Tiny alpine nation" },
+    { "word": "azerbaijan", "hint": "Baku is capital" },
+    { "word": "luxembourg", "hint": "Small EU country" }
+  ],
+  "Technology": [
+    { "word": "algorithm", "hint": "Step-by-step method" },
+    { "word": "encryption", "hint": "Secures data" },
+    { "word": "blockchain", "hint": "Ledger tech behind crypto" },
+    { "word": "quantum", "hint": "Next-gen computing" }
+  ],
+  "Movies": [
+    { "word": "interstellar", "hint": "Space & time" },
+    { "word": "terminator", "hint": "Time-travel cyborg" },
+    { "word": "inception", "hint": "Dream within a dream" },
+    { "word": "gladiator", "hint": "Roman warrior epic" }
+  ]
+},
+
+ "Expert": {
+  "Animals": [
+    { "word": "axolotl", "hint": "Mexican walking fish" },
+    { "word": "echidna", "hint": "Spiny anteater" },
+    { "word": "narwhal", "hint": "Unicorn of the sea" },
+    { "word": "cassowary", "hint": "Dangerous bird from Australia" }
+  ],
+  "Countries": [
+    { "word": "kyrgyzstan", "hint": "Celestial mountains" },
+    { "word": "equatorialguinea", "hint": "Only Spanish-speaking Africa nation" },
+    { "word": "turkmenistan", "hint": "Gas-rich Central Asia" },
+    { "word": "micronesia", "hint": "Pacific island nation" }
+  ],
+  "Technology": [
+    { "word": "microarchitecture", "hint": "CPU internals" },
+    { "word": "electroluminescence", "hint": "Light from electricity" },
+    { "word": "nanotechnology", "hint": "Science at atomic scale" },
+    { "word": "superconductivity", "hint": "Zero resistance state" }
+  ],
+  "Movies": [
+    { "word": "schindlerslist", "hint": "Historic black & white" },
+    { "word": "requiemforadream", "hint": "Dark Aronofsky drama" },
+    { "word": "mulhollanddrive", "hint": "David Lynch thriller" },
+    { "word": "synecdoche", "hint": "Charlie Kaufman puzzle film" }
+  ]
+}
+
+  }
+}

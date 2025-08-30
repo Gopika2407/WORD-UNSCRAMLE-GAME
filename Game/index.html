@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Word Scramble — Modular</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <canvas id="fallingLetters"></canvas>
+  <header class="app-header">
+    <h1>WORD SCRAMBLE</h1>
+
+    <div class="right-controls">
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button id="musicToggle" aria-label="Toggle music">🔊</button>
+    </div>
+  </header>
+  
+
+  <!-- Landing / Setup -->
+  <main class="container" id="screen-setup">
+    <section class="card">
+      <h2>Start Game</h2>
+
+      <label class="field">
+        <span>Player Name</span>
+        <input id="playerName" type="text" placeholder="Your name" />
+      </label>
+    
+      <div class="grid-2">
+        <label class="field">
+          <span>Level</span>
+          <select id="levelSelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Category</span>
+          <select id="categorySelect"></select>
+        </label>
+      </div>
+
+      <button id="startBtn" class="btn-primary">Start</button>
+    </section>
+
+
+    <section class="card" id="howto">
+      <h3>How it works</h3>
+      <ul>
+        <li>Pick a level & category</li>
+        <li>Unscramble the word before time runs out</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Game -->
+  <main class="container hidden" id="screen-game">
+    <section class="card game-card">
+      <div class="top-bar">
+        <div>⏳ Time: <span id="timeLeft">30</span>s</div>
+        <div>⭐ Score: <span id="score">0</span></div>
+      </div>
+      <div id="wordBox">
+        <p id="scrambledWord"></p>
+      </div>
+
+
+  
+
+      <label class="field">
+        <span>Your guess</span>
+        <input id="guessInput" type="text" placeholder="Type here and press Enter" />
+      </label>
+
+      <div class="buttons">
+        <button id="submitBtn" class="btn-primary">Submit</button>
+        <button id="nextBtn" class="btn">Next</button>
+        <button id="restartBtn" class="btn-danger">Restart</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </section>
+
+    <section class="card" id="leaderboardSection" style="display:none; margin-top: 20px;">
+  <h3>🏆 Leaderboard</h3>
+  <table id="leaderboardTable">
+    <thead>
+      <tr>
+        <th>Rank</th>
+        <th>Player</th>
+        <th>Level</th>
+        <th>Category</th>
+        <th>Score</th>
+      </tr>
+    </thead>
+    <tbody id="leaderboardBody">
+      <!-- Scores will be injected here -->
+    </tbody>
+  </table>
+</section>
+
+  <!-- Leaderboard Section (hidden until game ends) -->
+
+
+
+  <!-- Scripts (ES modules) -->
+  <script type="module" src="js/game.js"></script>
+
+  <script>
+const canvas = document.getElementById("fallingLetters");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const fontSize = 30;
+const numLetters = 50; // number of falling letters
+
+// Each letter is an object with position & speed
+let fallingLetters = [];
+
+function createLetter() {
+  return {
+    x: Math.random() * canvas.width,
+    y: -fontSize,
+    char: letters.charAt(Math.floor(Math.random() * letters.length)),
+    speed: 2 + Math.random() * 3,
+    color: `hsl(${Math.random() * 360}, 100%, 50%)`
+  };
+}
+
+// Initialize letters
+for (let i = 0; i < numLetters; i++) {
+  fallingLetters.push(createLetter());
+}
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  ctx.font = fontSize + "px Arial";
+  ctx.textAlign = "center";
+
+  for (let letter of fallingLetters) {
+    ctx.fillStyle = letter.color;
+    ctx.fillText(letter.char, letter.x, letter.y);
+
+    letter.y += letter.speed;
+
+    // Reset when it goes off screen
+    if (letter.y > canvas.height) {
+      Object.assign(letter, createLetter());
+    }
+  }
+
+  requestAnimationFrame(draw);
+}
+
+draw();
+
+// Resize canvas
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+</script>
+  
+</body>
+</html>
